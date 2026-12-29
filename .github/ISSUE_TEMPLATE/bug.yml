@@ -1,11 +1,11 @@
-name: Something is broken
+name: Report a bug
 description: Dictra did something wrong, or nothing at all
 labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        This page is public. Please cover private text in screenshots of the shelf. Українською теж можна.
+        This page is public. Please hide anything personal in your screenshots. Українською теж можна.
   - type: textarea
     id: what
     attributes:
@@ -32,7 +32,7 @@ body:
     id: area
     attributes:
       label: Where?
-      options: [Dictation, Translation, Shelf and history, Boards, Pasting, Settings and backup, Installing, Somewhere else]
+      options: [Dictation, Translation, Clipboard history, Boards, Pasting, Settings and backup, Installing, Somewhere else]
     validations:
       required: true
   - type: input

@@ -1,112 +1,116 @@
 <div align="center">
 
-<img src="images/icon.png" width="128" alt="Dictra icon: the letter D, from teal to orange">
+<img src="images/icon.png" width="128" alt="Dictra icon: the letter D with a teal to orange gradient">
 
 # Dictra for Mac
 
-Hold a shortcut and speak. Your words appear in the app you are in, translated if you like.<br>
-The text, links and pictures you copy wait on a shelf with your dictations, one shortcut away.
+**Dictation, translation and clipboard history**
+
+Hold a shortcut and speak. Dictra pastes the text into the app you're using, and can translate it first.<br>
+Your dictations and the text, links and images you copy stay in a history you can search.
 
 [**Download the beta**](https://github.com/vlaskos/dictra/releases) · [Install](#install) · [Privacy](#privacy) · [Українською](README.uk.md)
 
-macOS 26 or later · free while in beta
+macOS 26 or later · free during the beta
 
 </div>
 
-![The Dictra shelf on the right side of the screen, with two dictations and a picture](images/shelf-side.jpg)
+![Dictra's clipboard history on the right side of the screen](images/shelf-side.jpg)
 
-## Say it instead of typing it
+## Dictation and translation
 
-Hold `⌥⌘D`, talk, let go. The text appears where your cursor is. Hold `⌥⌘T` instead and it arrives in another language.
+Hold `⌥⌘D` while you speak. When you let go, the text is pasted at your cursor. Use `⌥⌘T` to have it translated first.
 
-![Ukrainian speech became an English sentence in a draft, and both versions are on the shelf](images/dictation.jpg)
+![A sentence spoken in Ukrainian, pasted into a draft in English](images/dictation.jpg)
 
-- **It detects the language you speak.** There is nothing to switch.
-- **Translation into English, Ukrainian, Polish or Russian**, done by macOS on your Mac. Download the languages you need once, in
-  Settings → Translation. Without them the text arrives as you said it.
-- **Both versions are kept.** The card shows what you said and what was pasted, and you can search for either.
-- **Four speech models**, from a small 75 MB one to Parakeet v3, which knows 25 European languages.
-- **Tidier text.** With Apple Intelligence on, Dictra adds punctuation and drops “um” and repeated words. Apple Intelligence does
-  not read Ukrainian, Russian or Polish yet, so text in those languages stays as you said it.
+- **Automatic language detection.** You don't have to pick a language before you speak.
+- **Translation into English, Ukrainian, Polish and Russian.** macOS translates offline. Download the languages you need in
+  Settings → Translation first, or the text is pasted untranslated.
+- **The original and the translation are both saved.** You can search for either.
+- **Four speech models.** The smallest is 75 MB. The largest, Parakeet v3, is 632 MB and understands 25 European languages.
+- **Automatic cleanup.** With Apple Intelligence on, Dictra adds punctuation and removes “um” and repeated words. Apple
+  Intelligence doesn't support Ukrainian, Polish or Russian yet, so text in those languages isn't edited.
 
-## Find what you copied an hour ago
+## Clipboard history
 
-Press `⌥⌘V` to open the shelf. It remembers text, links and pictures. Start typing to search, choose a
-card and press `Return`: it is copied, and `⌘V` pastes it. If you want Dictra to paste it for you, choose **Into the active app** in
-Settings → General.
+Press `⌥⌘V` to open the shelf, a panel that shows your clipboard history and dictations as cards. Start typing to search, then press
+`Return` to go to the results. `Return` on a card copies it, and `⌘V` pastes it. To have Dictra paste it for you, choose **Into the active app** in Settings → General.
 
-![The shelf at the bottom of the screen in light mode, with tabs for history and three boards](images/shelf-bottom.jpg)
+![The shelf at the bottom of the screen in light mode, with history and three boards](images/shelf-bottom.jpg)
 
-- **Boards** for things you use often. What is on a board stays there when history is cleared.
-- **Any edge of the screen will do**, and the shelf can be light, dark or follow macOS.
-- **Works without a mouse.** You can search, paste, pin, preview and delete from the keyboard.
-- **You decide how long history lasts:** a day, a week, a month, a year or forever.
-- **Backup to one file**, with a password if you want one.
+- **Boards** for things you use often. Clearing your history doesn't touch them.
+- **A shelf on any side of the screen**, in light or dark mode.
+- **Keyboard control** for searching, pasting, pinning, previewing and deleting.
+- **History that lasts** a day, a week, a month, a year or forever.
+- **Backup** to a single file, with an optional password.
 
 ## Install
 
 1. Download `Dictra-<version>.dmg` from [Releases](https://github.com/vlaskos/dictra/releases) and open it.
 2. Drag Dictra to Applications and open it from there.
-3. macOS will say it cannot check the app. Close that message without moving Dictra to the Trash, open **System Settings →
-   Privacy & Security**, scroll down and click **Open Anyway** next to Dictra. The warning comes back once more: confirm that you want
-   to open it. macOS may ask for your password.
-4. Follow the welcome window. It asks for the microphone, for permission to paste, and for a speech model to download.
+3. macOS will warn you that it can't check the app. Close the warning, but don't move Dictra to the Trash. Open **System Settings →
+   Privacy & Security**, scroll down and click **Open Anyway** next to Dictra. When the warning comes back, confirm that you want to
+   open the app. macOS may ask for your password.
+4. In the welcome window, allow the microphone, turn on Accessibility so Dictra can paste text, then download a speech model.
 
 > [!NOTE]
-> Step 3 is there because the beta is not notarized by Apple yet. Each release lists a SHA-256 checksum, so you can make sure the
-> file you downloaded is the one published here: `shasum -a 256 ~/Downloads/Dictra-<version>.dmg`
+> Step 3 is needed because the beta isn't notarized by Apple yet. To check that your download is genuine, compare its SHA-256
+> checksum with the one in the release notes. This Terminal command shows it:
+> `shasum -a 256 ~/Downloads/Dictra-<version>.dmg`
 
-**Updating:** quit Dictra, then replace the app in Applications with the new one. History, boards and settings are kept. Until the
-app is notarized, macOS may block the new version too, so repeat step 3, and it may ask for the permissions again.
+**Updating.** Quit Dictra and replace it in Applications with the new version. Your history, boards and settings are kept. You may
+have to repeat step 3 and grant the permissions again.
 
 ## Shortcuts
 
-| | |
+| Action | Keys |
 |---|---|
 | Dictate | hold `⌥⌘D` |
 | Dictate and translate | hold `⌥⌘T` |
 | Open or close the shelf | `⌥⌘V` |
-| Paste, or paste as plain text | `Return`, `⇧Return` |
-| Paste one of the first nine cards | `⌘1` to `⌘9` |
-| Look closer, copy, open a link | `Space`, `⌘C`, `⌘O` |
+| Paste a card, paste as plain text | `Return`, `⇧Return` |
+| Paste one of the first nine cards | `⌘1`–`⌘9` |
+| Preview, copy, open a link | `Space`, `⌘C`, `⌘O` |
 | Delete, undo | `⌫`, `⌘Z` |
-| Pin to a board | `⌥1` to `⌥9` |
-| Next translation language | `⌘L` |
-| New board, new text on a board | `⇧⌘N`, `⌘N` |
+| Pin to a board | `⌥1`–`⌥9` |
+| Change the translation language | `⌘L` |
+| New board, new text item | `⇧⌘N`, `⌘N` |
 
-The first three work in every app and can be changed in Settings. The paste keys copy the card until you choose **Into the active app**
-in Settings → General. To dictate without holding a key, right-click the menu bar icon and choose Dictate.
+The first three work in any app, and you can change them in Settings. The rest work while the shelf is open. Until you choose
+**Into the active app** in Settings → General, `Return`, `⇧Return` and `⌘1`–`⌘9` only copy the card.
+
+You can also dictate without a shortcut: right-click the Dictra icon in the menu bar and choose Dictate.
 
 ## Privacy
 
 ![Settings for speech models and privacy](images/settings.jpg)
 
-- **Speech is recognized and translated on your Mac.** Recordings are not kept.
-- **No account, no analytics, no ads.** Dictra has no server.
-- **It goes online to download a speech model** from Hugging Face. Translation languages come from Apple when
-  you ask for them in Settings. After that dictation and translation work offline.
-- **Passwords are skipped** when the app you copy from marks them as secret. Some browser extensions do not, so you can list apps
-  that Dictra should ignore, or pause it.
-- **History stays in a folder on your Mac**, `~/Library/Application Support/Dictra`. Dictra does not encrypt it, so FileVault is
-  worth turning on.
+- **Speech is recognized and translated on your Mac.** Audio isn't saved.
+- **No sign-up, analytics or ads.** Dictra has no server of its own.
+- **Dictra only goes online for downloads:** speech models from Hugging Face and translation languages from Apple.
+- **Passwords aren't saved** when an app marks them as confidential. Some browser extensions don't mark them. In
+  that case, pause the history or add the app to the ignored list.
+- **Your history stays on your Mac**, in `~/Library/Application Support/Dictra`. It isn't encrypted, so we recommend turning on
+  FileVault.
 
-Dictra asks for two permissions. The **microphone** is for dictation. **Accessibility** lets it press `⌘V` for you. Without the
-second one your text is copied and you paste it yourself.
+Dictra needs the **microphone** to hear you and the **Accessibility** permission to paste into other apps. Without Accessibility,
+Dictra copies the text and you paste it with `⌘V`.
 
-## Good to know
+## Beta limitations
 
-- Dictra needs macOS 26. It is built for Apple silicon and Intel, but has not been tried on an Intel Mac yet.
-- `⌥⌘D` also hides the Dock in macOS. If that bothers you, choose another shortcut.
-- The interface is in English and Ukrainian.
+- The same download should also run on Intel Macs, but it hasn't been tested on one.
+- Files copied in Finder aren't saved to the history.
+- `⌥⌘D` also hides the Dock in macOS. If that gets in your way, change the shortcut in Dictra's settings.
+- The interface is available in English and Ukrainian.
 
 ## Feedback
 
-Found a bug, or is something missing? [Open an issue](https://github.com/vlaskos/dictra/issues/new/choose). Issues are public, so please
-cover private text in screenshots of the shelf.
+Found a bug or have an idea? [Open an issue](https://github.com/vlaskos/dictra/issues/new/choose). Issues are public, so hide
+anything personal before you post a screenshot.
 
 ## License
 
-Dictra is free to use, but it is not open source. This repository holds the description and the releases, not the code. See
-[LICENSE](LICENSE), and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the libraries and models it is built with.
+Dictra is free, but not open source. This repository contains the documentation and releases, not the source code. Terms of use: [LICENSE](LICENSE).
+Libraries and models used: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 © 2026 Vladyslav Kosyi
