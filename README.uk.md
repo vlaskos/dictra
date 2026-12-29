@@ -11,7 +11,8 @@
 
 [**Завантажити бета-версію**](https://github.com/vlaskos/dictra/releases) · [Встановлення](#встановлення) · [Приватність](#приватність) · [English](README.md)
 
-macOS 26 або новіша · безкоштовно на час бета-тестування
+macOS 26 або новіша · безкоштовно на час бета-тестування<br>
+Шукаєте Dictra для iPhone? Вона в [App Store](https://apps.apple.com/app/id6836313342).
 
 </div>
 

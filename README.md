@@ -11,7 +11,8 @@ Your dictations and the text, links and images you copy stay in a history you ca
 
 [**Download the beta**](https://github.com/vlaskos/dictra/releases) · [Install](#install) · [Privacy](#privacy) · [Українською](README.uk.md)
 
-macOS 26 or later · free during the beta
+macOS 26 or later · free during the beta<br>
+Looking for the iPhone app? It's on the [App Store](https://apps.apple.com/app/id6836313342).
 
 </div>
 
