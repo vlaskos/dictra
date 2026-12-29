@@ -1,0 +1,39 @@
+Dictra License
+
+Copyright © 2026 Vladyslav Kosyi. All rights reserved.
+
+"Dictra" means the Dictra application for macOS as published in the releases of
+this repository, together with the texts and images in this repository.
+
+1. What you may do
+   You may download and install Dictra and use it free of charge, for yourself
+   and at work, on as many Macs as you use.
+   You may share a link to this repository, and show screenshots of Dictra when
+   you write or talk about it.
+
+2. What you may not do without written permission
+   - sell, rent or sublicense Dictra;
+   - publish or pass on copies of it, changed or unchanged;
+   - change it, or take it apart to recover its source code, except where the
+     law allows this regardless of this license;
+   - use its name or icon for another product, or as if you were its author.
+
+3. What is yours
+   What you dictate, copy and store with Dictra belongs to you. This license
+   gives the author no right to it.
+
+4. Libraries and models by others
+   Dictra contains software, and downloads speech models, made by others. They
+   have their own licenses, listed in THIRD-PARTY-NOTICES.md. Nothing here
+   limits the rights those licenses give you.
+
+5. No warranty
+   Dictra is provided "as is", without warranty of any kind. It is a beta: it
+   can make mistakes in recognition and translation, and it can lose data, so
+   keep backups. As far as the law allows, the author is not liable for damage
+   that comes from using Dictra or from not being able to use it.
+
+6. Changes and end
+   Later versions of Dictra may come with a different license. This one stays
+   valid for the versions it was published with. It ends if you break it, and
+   you then have to delete your copies of Dictra.
